@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "PRODUCT OWNER",
+    "name": "Bill Mahoney",
+    "image": "/images/photo1.png"
+  },
+  {
+    "id": 2,
+    "title": "ART DIRECTOR",
+    "name": "Saba Cabrera",
+    "image": "/images/photo2.png"
+  },
+  {
+    "id": 3,
+    "title": "TECH LEAD",
+    "name": "Shae Le",
+    "image": "/images/photo3.png"
+  },
+  {
+    "id": 4,
+    "title": "UX DESIGNER",
+    "name": "Skylah Lu",
+    "image": "/images/photo4.png"
+  },
+  {
+    "id": 5,
+    "title": "DEVELOPER",
+    "name": "Griff Richards",
+    "image": "/images/photo5.png"
+  },
+  {
+    "id": 6,
+    "title": "DEVELOPER",
+    "name": "Stan John",
+    "image": "/images/photo6.png"
+  }
+]

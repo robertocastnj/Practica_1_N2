@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+.vertical-text {
+  writing-mode: vertical-rl;
+}
+
+.team-grid > div:nth-child(even) {
+  margin-top: 4rem;
+}
+
+@media (min-width: 640px) {
+  .team-grid > div:nth-child(even) {
+    margin-top: 0rem;
+  }
+  .team-grid > div:nth-child(2) {
+    margin-top: 4rem;
+  }
+  .team-grid > div:nth-child(5) {
+    margin-top: 4rem;
+  }
+}
